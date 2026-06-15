@@ -24,27 +24,21 @@ I enjoy solving infrastructure challenges, automating deployments, and building 
 ## 🛠 Tech Stack
 
 ### DevOps
-
 Docker • Kubernetes • Helm • GitHub Actions • Jenkins
 
 ### Infrastructure
-
 Terraform • Ansible
 
 ### Monitoring
-
 Prometheus • Grafana • ELK Stack
 
 ### Operating System
-
 Linux • Ubuntu
 
 ### Scripting
-
 Bash
 
 ### Version Control
-
 Git • GitHub
 
 ---
